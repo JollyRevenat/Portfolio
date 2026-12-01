@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="50 100 320 260" width="640" height="520"><title>Blue-front CubeOS cube illustration</title><rect x="50" y="100" width="320" height="260" fill="#0b1322"/><g stroke="#0b1322" stroke-width="4" stroke-linejoin="round">
+<path d="M110 170L210 112L310 170L210 228Z" fill="#eef4fb"/>
+<path d="M110 170L210 228V348L110 290Z" fill="#269bc8"/>
+<path d="M210 228L310 170V290L210 348Z" fill="#d88e48"/>
+<path d="M143 151L243 209M177 132L277 189M143 189L243 132M177 209L277 151M143 189V309M177 209V329M110 210L210 268M110 250L210 308M243 209V329M277 189V309M210 268L310 210M210 308L310 250" fill="none"/>
+</g></svg>

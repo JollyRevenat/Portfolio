@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-R9VES5CG06"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-R9VES5CG06');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+    <title>CubeOS | Charles Blake</title>
+    <meta name="description" content="A Bluetooth smart cube becomes a Windows controller, solve timer, and practice companion. The story behind CubeOS.">
+    <meta name="theme-color" content="#f5f7fa" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#050a14" media="(prefers-color-scheme: dark)">
+    <meta property="og:title" content="CubeOS | Charles Blake">
+    <meta property="og:description" content="A Bluetooth smart cube becomes a Windows controller, solve timer, and practice companion. The story behind CubeOS.">
+    <meta property="og:image" content="https://charlesblake.com/assets/img/og-canyon.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="canonical" href="https://charlesblake.com/project-cubeos.html">
+    <meta property="og:url" content="https://charlesblake.com/project-cubeos.html">
+    <meta property="og:type" content="website">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Charles Blake climbing through a red-rock slot canyon">
+    <meta property="og:site_name" content="Charles Blake">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://charlesblake.com/"}, {"@type": "ListItem", "position": 2, "name": "Projects", "item": "https://charlesblake.com/projects.html"}, {"@type": "ListItem", "position": 3, "name": "CubeOS", "item": "https://charlesblake.com/project-cubeos.html"}]}</script>
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <div class="ambient" aria-hidden="true">
+        <div class="ambient__blob ambient__blob--1"></div>
+        <div class="ambient__blob ambient__blob--2"></div>
+        <canvas class="ambient__snow"></canvas>
+    </div>
+
+    <header class="site-header">
+        <div class="wrap">
+            <a href="index.html" class="brand" aria-label="Charles Blake, home">
+                <img src="assets/logo-primary.png" alt="" width="26" height="29">
+                <span>Charles Blake</span>
+            </a>
+            <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+                <span></span><span></span><span class="sr-only">Menu</span>
+            </button>
+            <nav class="nav" id="site-nav" aria-label="Primary">
+                <a href="index.html">Home</a>
+                <a href="projects.html" aria-current="location">Projects</a>
+                <a href="about.html">About</a>
+                <a href="education.html">World Education</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-hero"><div class="wrap">
+            <a class="link case-back" href="projects.html#cubeos">&larr; All projects</a>
+            <span class="label">Hardware meets software &middot; In development</span>
+            <h1>CubeOS</h1>
+            <p class="lede">A twist of a cube. A different way to use a computer.</p>
+            <div class="tags"><span class="tag">Bluetooth LE</span><span class="tag">Python</span><span class="tag">Windows desktop</span></div>
+            <p><a class="btn btn--primary" href="assets/downloads/cubeos-source-2026-12-01.zip" download>Download Python source &darr;</a></p>
+            <p>ZIP &middot; 103 KB &middot; Windows development snapshot</p>
+        </div></section>
+        <div class="wrap case-layout">
+            <nav class="case-nav" aria-label="On this page">
+                <a href="#idea">The idea</a><a href="#control">Desktop control</a><a href="#practice">Solve &amp; practice</a><a href="#engineering">How it works</a><a href="#progress">Progress &amp; next steps</a><a href="#download">Get the source</a>
+            </nav>
+            <div class="case-content">
+                <section id="idea" class="case-section">
+                    <h2>What if the cube were the controller?</h2>
+                    <p>CubeOS started with a Bluetooth-connected GoCube and a question: could turning its faces do something useful on my PC? I built a Windows app that turns those physical moves into configurable desktop actions, then expanded it into a place to solve, learn, and practice.</p>
+                    <p>The same cube can switch browser tabs, scroll a page, or control music. When it is time to solve, those mappings pause and the cube becomes the input for a timer, a lesson, or a drill.</p>
+                    <figure class="case-figure">
+                        <img src="assets/projects/cubeos/cube-flow.svg" alt="A blue-front cube connects through Bluetooth to CubeOS, which routes moves to desktop controls or solving and practice." width="960" height="480" decoding="async">
+                        <figcaption>One physical input, two uses. A diagram of the project, not an application screenshot.</figcaption>
+                    </figure>
+                </section>
+                <section id="control" class="case-section">
+                    <h2>Make each turn your own.</h2>
+                    <p>The mapping editor lets me assign actions to quarter-turns, their inverses, and half-turns. Blue faces forward and white faces up, giving the controls a consistent frame of reference.</p>
+                    <dl class="case-facts">
+                        <div><dt>Navigate</dt><dd>Switch Chrome tabs, scroll pages, and move between Windows virtual desktops.</dd></div>
+                        <div><dt>Manage windows</dt><dd>Minimize the active window or restore a minimized app, including one minimized manually.</dd></div>
+                        <div><dt>Control media</dt><dd>Play or pause, skip tracks, and adjust volume with a face turn.</dd></div>
+                        <div><dt>Customize</dt><dd>Edit and save bindings, leave a direction unassigned, or pause mappings to handle the cube freely.</dd></div>
+                    </dl>
+                    <p>The live 3D viewer shows orientation, sticker colors, and turn history. Test mode keeps that feedback visible while desktop actions are paused.</p>
+                </section>
+                <section id="practice" class="case-section">
+                    <h2>From a desktop tool to a practice companion.</h2>
+                    <p>Reading the cube&rsquo;s state opened up more than shortcuts. CubeOS can follow a scramble, detect the first move of a solve, and recognize when the cube is solved.</p>
+                    <div class="case-disclosures">
+                        <details open><summary>Timed solves and a record of every move</summary><div class="case-disclosure-body"><p>A guided scramble leads into optional 15-second inspection. The first turn starts the timer; reaching the solved state stops it. Local history stores times and timestamped moves, with averages, penalties, JSON export, and a breakdown of cross, F2L, OLL, and PLL stages.</p></div></details>
+                        <details><summary>Lessons, algorithm drills, and games</summary><div class="case-disclosure-body"><p>A seven-step beginner lesson checks progress against the actual cube. OLL and PLL drills guide the cube into a case and time the attempt, with an option to hide the algorithm for recall practice. Notation Sprint turns prompted moves into a short accuracy game.</p></div></details>
+                        <details><summary>A solution guide that follows the cube</summary><div class="case-disclosure-body"><p>A two-phase solver generates a solution from the current sticker state and checks it against a separate cube model. The next move is highlighted, and an unexpected turn causes the guide to recalculate. Solutions are near-optimal, not guaranteed shortest. The guide hides during timed attempts and practice activities.</p></div></details>
+                    </div>
+                </section>
+                <section id="engineering" class="case-section">
+                    <h2>Turning telemetry into intentional actions.</h2>
+                    <ol class="case-steps">
+                        <li><h3>Read the cube</h3><p>Python and Bleak receive Bluetooth LE notifications for turns, orientation, and state. Reconnection handling lets the reader recover when the cube sleeps or disconnects.</p></li>
+                        <li><h3>Interpret the move</h3><p>The controller converts protocol faces into the blue-front frame. When a half-turn is mapped, a short detection window distinguishes two quarter-turns from a single turn, so one gesture does not fire both actions.</p></li>
+                        <li><h3>Respond in the right context</h3><p>A local web interface runs inside a pywebview desktop window. Windows APIs handle window actions, while focus checks guard app-specific shortcuts. Mappings pause during practice and while Windows is locked.</p></li>
+                    </ol>
+                    <p>The controller, interface assets, and solve history run locally. The app does not need a cloud account for its core cube features.</p>
+                </section>
+                <section id="progress" class="case-section">
+                    <span class="label">Project snapshot &middot; December 1, 2026</span>
+                    <h2>A working prototype, with more to test.</h2>
+                    <p>The desktop controller, mapping editor, viewer, timer, and practice features are implemented. The project includes automated checks for protocol decoding, mappings, solving, and interface behavior. Hardware behavior and app-specific integrations still need hands-on testing.</p>
+                    <aside class="case-note"><strong>Windows unlock is experimental.</strong><p>A separate native C++ prototype explores unlocking an already-locked Windows session after a fresh solve. Its build and initial contract tests passed, but end-to-end sign-in testing is unfinished. The test VM encountered a boot-loader failure, and the provider has not been installed on my main PC. This is not a released sign-in feature or a replacement for a security key.</p></aside>
+                    <p>ChatGPT controls are also a work in progress: voice activation depends on an available voice button in the current chat. A polished Windows installer, broader hardware testing, and a recorded walkthrough are next steps.</p>
+                </section>
+                <section id="download" class="case-section">
+                    <h2>Try it on your own cube.</h2>
+                    <p>The download includes the Python source, local web interface, dependency list, setup scripts, and automated checks. Extract the ZIP and start with its README for installation and Bluetooth discovery.</p>
+                    <dl class="case-facts"><div><dt>You will need</dt><dd>A Windows PC with Bluetooth LE, a compatible GoCube, Python 3.12, and the Edge WebView2 Runtime. Setup downloads dependencies; core cube features then run locally.</dd></div><div><dt>What is included</dt><dd>The controller, timer, practice features, and source tests. This is a development snapshot, not a signed installer. No personal device settings or solve history are included.</dd></div><div><dt>What is excluded</dt><dd>The experimental native Windows unlock provider and credential enrollment tools. This package does not install or enable cube-based Windows sign-in.</dd></div></dl>
+                    <p><a class="btn btn--primary" href="assets/downloads/cubeos-source-2026-12-01.zip" download>Download CubeOS source &darr;</a></p>
+                    <p><a class="link" href="assets/downloads/cubeos-source-2026-12-01.zip.sha256">View SHA-256 checksum</a> &middot; Snapshot dated December 1, 2026.</p>
+                </section>
+                <div class="case-end"><a class="link" href="projects.html#cubeos">&larr; All projects</a><a class="link" href="project-assess.html">Next: Assess &rarr;</a></div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="footer-brand">
+                <img src="assets/logo-primary.png" alt="" width="26" height="29" loading="lazy">
+                <span>&copy; <span data-year>2026</span> Charles Blake &middot; Built in Bountiful, fueled by bluebird days.</span>
+            </div>
+            <div class="footer-links">
+                <a href="https://www.instagram.com/charles_david_blake/" target="_blank" rel="noreferrer">Instagram</a>
+                <a href="mailto:charlesdavidblake@gmail.com" data-email>Email</a>
+                <a href="https://github.com/JollyRevenat" target="_blank" rel="noreferrer">GitHub</a>
+                <a href="https://www.credly.com/users/charles-david-blake" target="_blank" rel="noreferrer">Credly</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

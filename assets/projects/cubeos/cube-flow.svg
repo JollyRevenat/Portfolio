@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480">
+<title>CubeOS: from physical turns to desktop actions and practice</title>
+<rect width="960" height="480" fill="#0b1322"/>
+<g fill="none" stroke="#65778f" stroke-width="2"><path d="M330 240H455M595 240H655V160H700M655 240V320H700"/><circle cx="655" cy="240" r="5" fill="#7ddcff" stroke="none"/></g>
+<g stroke="#0b1322" stroke-width="4" stroke-linejoin="round">
+<path d="M110 170L210 112L310 170L210 228Z" fill="#eef4fb"/>
+<path d="M110 170L210 228V348L110 290Z" fill="#269bc8"/>
+<path d="M210 228L310 170V290L210 348Z" fill="#d88e48"/>
+<path d="M143 151L243 209M177 132L277 189M143 189L243 132M177 209L277 151M143 189V309M177 209V329M110 210L210 268M110 250L210 308M243 209V329M277 189V309M210 268L310 210M210 308L310 250" fill="none"/>
+</g>
+<rect x="455" y="203" width="140" height="74" rx="12" fill="#152638" stroke="#7ddcff"/>
+<g font-family="system-ui,Segoe UI,sans-serif" text-anchor="middle">
+<text x="210" y="401" fill="#a9b6c8" font-size="20">Turn the cube</text>
+<text x="394" y="218" fill="#a9b6c8" font-size="16">BLE</text>
+<text x="525" y="249" fill="#eef4fb" font-size="25" font-weight="600">CubeOS</text>
+<text x="800" y="157" fill="#eef4fb" font-size="23">Control</text><text x="800" y="185" fill="#a9b6c8" font-size="17">Tabs · windows · music</text>
+<text x="800" y="317" fill="#eef4fb" font-size="23">Practice</text><text x="800" y="345" fill="#a9b6c8" font-size="17">Solve · learn · play</text>
+</g></svg>
